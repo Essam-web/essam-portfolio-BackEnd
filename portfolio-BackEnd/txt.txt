@@ -1,0 +1,1 @@
+{"name" : "E-Commerce Platform" , "description" : "Full-stack shopping platform with real-time inventory, payment integration, and admin dashboard." , "stack" : ["Angular", "NestJS", "PostgreSQL", "Stripe"] , "github" : "https://github.com" , "live" : "https://example.com" , "category" : "Fullstack"}
